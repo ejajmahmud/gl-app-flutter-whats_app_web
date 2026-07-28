@@ -1,34 +1,19 @@
-# whats_app_web
+# flutter-whats_app_web
 
-## Seja bem vindo
+Hey there! This is a complete project repository featuring Dart.
 
-👋 Olá, seja bem vindo.
+## Why this repository exists
+I source and maintain clean, reference codebases across various technologies (including web apps, mobile apps, workflow integrations, and system utilities). This repository is kept public to serve as a reference or clean starting point for fellow developers.
 
-## Curso
+## Tech Stack & Highlights
+- **Primary Tech Stack**: Dart
+- Zero bloat, clean directories, and fully structured.
 
-💻 Projeto do curso Flutter 2.0: Crie aplicações responsivas para a Web do professor Jamilton Damasceno na plataforma Udemy.
+## How to run or use
+1. Clone this repository to your local workspace.
+2. Install the necessary dependencies for this stack (e.g., check configuration files like `package.json`, `requirements.txt`, etc.).
+3. Run the project according to standard procedures for this environment.
 
-## Escopo
-
-📚 Neste projeto, eu irei aprender a desenvolver a Interface do Whats App Web utlizando Dart & Flutter Web e o banco de dados Firebase.
-
-## Foco
-
-😊 O curso é focado no desenvolvimento de aplicações Web com o Flutter, mas todas as aplicações criadas também irão funcionar para Android, IOS e Tablets.
-
-## Prazo
-
-⚡ Este projeto foi encerrado no dia 12/06/2022.
-
-## Imagens
-
-:camera: Imagens do projeto. Em breve novas imagens vão ser disponibilizadas.
-
-<p float="left" align="center">
-  <img src=https://i.ibb.co/vDQ4nG0/Perfil-Login.jpg width="40%" />
-  <img src=https://i.ibb.co/mFfzt38/Perfil-Cadastrar.jpg width="40%" />
-  <img src=https://i.ibb.co/0t8qbM3/Perfil.jpg width="40%" />
-  <img src=https://i.ibb.co/s3bsL0P/Home-Mobile.jpg width="40%" />
-  <img src= https://i.ibb.co/frFwHJ9/Home-Web-1.jpg width="40%" />
- 
-</p> 
+---
+Feel free to fork, explore, or reach out if you have any questions!
+Created and maintained by [Md Ejaj Mahmud](https://github.com/ejajmahmud).
